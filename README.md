@@ -24,3 +24,24 @@ ver y small dni: dni livia mesfin yumes (cut the ribbons) && (yumeshipper) antis
 </details>
     </td>
   </tr>
+
+  <details>
+<summary>kinlist</summary>
+🌟 - livia mesfin ctr (yumekin+clink) ayumu fujino lookback (fictkin) kokomi teruhashi tdlosk (kin) gretchen wieners mean girls (fictkin) cady heron mean girls (heavy kin) ryusei shidou bllk (kin) monika ddlc (fictkin)
+<br>
+
+<br>
+all softsharing+sharing ♡
+</details>
+    </td>
+  </tr>
+  <details>
+<summary>mi friends</summary>
+♥︎ me myself and i, luke, kiya, damian, vei, nev, isa, crimsonjudgesys, FAGGOT GC
+<br>
+     
+<br>
+not in order, ask2be added❤️‍🩹 if we’re close enough udont need2 ask
+</details>
+    </td>
+ </tr>
